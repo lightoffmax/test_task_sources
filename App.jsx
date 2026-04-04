@@ -40,7 +40,7 @@ function App() {
     }
     return (
     <div className={"flex flex-col md:grid md:grid-cols-3 w-full h-full py-5 md:px-20 px-5 gap-5"}>
-        <div className={"flex flex-col p-5 border-b-1 md:border-r-1 border-gray-300 gap-10 overflow-scroll"}>
+        <div className={"flex flex-col p-5 border-b-1 md:border-b-0 md:border-r-1 border-gray-300 gap-10 overflow-scroll"}>
             <form className={"flex flex-col w-full gap-3"}>
                 <input className={"bg-gray-300 rounded p-3 outline-none"}
                         value={data.id}
