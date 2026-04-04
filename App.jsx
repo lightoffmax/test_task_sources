@@ -39,7 +39,7 @@ function App() {
             ).catch(err => setData({...data, resp : err.message}))
     }
     return (
-    <div className={"flex flex-col md:grid md:grid-cols-3 w-full h-full py-5 md:px-20 px-5 gap-5"}>
+    <div className={"flex flex-col md:grid md:grid-cols-3 w-full h-full py-10 md:py-5 md:px-20 px-5 gap-5"}>
         <div className={"flex flex-col p-5 border-b-1 md:border-b-0 md:border-r-1 border-gray-300 gap-10 overflow-scroll"}>
             <form className={"flex flex-col w-full gap-3"}>
                 <input className={"bg-gray-300 rounded p-3 outline-none"}
@@ -77,7 +77,7 @@ function App() {
             </form>
         </div>
 
-        <div className={"flex flex-col col-span-2 gap-10 overflow-hidden"}>
+        <div className={"flex flex-col col-span-2 gap-10 h-full overflow-hidden"}>
             <h2 className={"text-[32px] text-white"}>Response :</h2>
             <div className={"h-full bg-gray-300 p-5 border-2 border-gray-500 rounded-[10px] overflow-scroll"}>
                 <pre className={"mx-auto"}>{JSON.stringify(data.resp, null, " ")}</pre>
